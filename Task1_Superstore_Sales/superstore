@@ -1,0 +1,4 @@
+Task1_Superstore_Sales/
+├── Superstore_Analysis.ipynb   (code, charts and takeaways)
+├── superstore_sales.csv        (dataset)
+└── README.md                   (project explanation)
